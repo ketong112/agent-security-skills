@@ -13,3 +13,6 @@ Assign a separate pass to disprove the candidate. Check parser differentials, en
 
 ## Output
 Verdict is proven, killed, or blocked with exact missing proof. Never bulk present weak candidates. Zero proven is a valid result.
+
+## Measured funnel amendment 16 Dec 2026
+Let discovery stay optimistic and wide, then cut downstream with measured gates. Pass 1.5 live re-verify and impact ladder, record severity lowered, raised, and closed rates. Pass 1.6 cross model disagreement check on a second model, record bad claim catch rate. Final cold submit gate reads full program policy with hard floors before human review, record auto closed share and survivor precision. Human submits every report. Track funnel numbers per hunt, a gate with no measured kill rate is decoration.
