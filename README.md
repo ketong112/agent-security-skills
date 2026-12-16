@@ -27,6 +27,7 @@ Each skill is a self contained Markdown playbook. Read the relevant `SKILL.md` b
 - [signature-nonce-rng-audit](skills/signature-nonce-rng-audit/SKILL.md)
 - [smart-contract-audit-readiness](skills/smart-contract-audit-readiness/SKILL.md)
 - [solana-advanced-surfaces](skills/solana-advanced-surfaces/SKILL.md)
+- [xss-to-rce-chain-audit](skills/xss-to-rce-chain-audit/SKILL.md)
 
 ## Safety
 
