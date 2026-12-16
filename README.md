@@ -36,3 +36,4 @@ These playbooks are defensive research guidance. They do not authorize testing a
 ## License
 
 MIT. See [LICENSE](LICENSE).
+- sponsored-relay-blind-token-audit
