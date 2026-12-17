@@ -22,6 +22,7 @@ Each skill is a self contained Markdown playbook. Read the relevant `SKILL.md` b
 - [lifecycle-state-atomicity](skills/lifecycle-state-atomicity/SKILL.md)
 - [neo-n3-node-security](skills/neo-n3-node-security/SKILL.md)
 - [obol-distributed-validator-security](skills/obol-distributed-validator-security/SKILL.md)
+- [pqc-migration-audit](skills/pqc-migration-audit/SKILL.md)
 - [recon-to-xss-pipeline](skills/recon-to-xss-pipeline/SKILL.md)
 - [rsi-security-research-loop](skills/rsi-security-research-loop/SKILL.md)
 - [signature-nonce-rng-audit](skills/signature-nonce-rng-audit/SKILL.md)
